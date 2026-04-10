@@ -1,0 +1,13 @@
+<component name="DebugServers">
+  <jlink-debug-target name="SEGGER J-Link" uniqueID="36bae79d-c103-4ae0-96d0-83f4601f5ee2" selected="true">
+    <debugger version="1" live-watches-enabled="false">
+      <debugger kind="GDB" isBundled="true" />
+      <env />
+    </debugger>
+    <gdbserver exe="C:\Program Files\SEGGER\JLink\JLinkGDBServerCL.exe" />
+    <console port="2334" type="SWO" />
+    <target device="STM32F746VG" reset-after="false" />
+    <connection extended-remote="false" port="4444" warmup-ms="500" />
+    <swo cpu-freq="214000000" />
+  </jlink-debug-target>
+</component>

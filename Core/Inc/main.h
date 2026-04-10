@@ -58,12 +58,13 @@ void setReset(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-//#define LWIP_DEBUG 0
+#define LWIP_DEBUG 0
 #define LWIP_NUM_NETIF_CLIENT_DATA 1
 #define LED_YELLOW_Pin GPIO_PIN_2
 #define LED_YELLOW_GPIO_Port GPIOE
 #define LED_RED_Pin GPIO_PIN_3
 #define LED_RED_GPIO_Port GPIOE
+
 /* USER CODE BEGIN Private defines */
 /* Flash user area definition *************************************************/
 /*
@@ -96,5 +97,3 @@ void setReset(void);
 #endif
 
 #endif /* __MAIN_H */
-
-/************************ (C) COPYRIGHT STMicroelectronics *****END OF FILE****/
